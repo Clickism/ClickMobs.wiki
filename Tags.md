@@ -67,3 +67,14 @@ You can find more details about which arguments they take in the next section.
 - ?mob(wolf) ?tamed # Will select tamed wolves.
 - not ?hostile ?silent # Will select passive and silent mobs.
 - ?mob(creeper, zombie, skeleton) # Will only select creepers, zombies, and skeletons.
+```
+If you want to allow only whitelisted mobs, blacklist all mobs.
+```yaml
+whitelisted_mobs:
+- cow
+- pig
+- sheep
+
+blacklisted_mobs:
+- ?all
+```
