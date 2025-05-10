@@ -2,7 +2,9 @@
 You can use tags to blacklist/whitelist mobs with certain properties.
 Combining tags alongside negating them gives you a powerful filtering tool, to only 
 blacklist/whitelist mobs you
-want. 
+want.
+
+_Note: Tags behave the same way on Fabric and Paper/Spigot._
 
 **Available tags:**
 
@@ -60,6 +62,7 @@ You can find more details about which arguments they take in the next section.
 ## Examples
 ```yaml
 - ?mob(cow, pig, sheep) ?baby ?nametagged(Cute!) # Will only select baby cows, pigs and sheep that are named "Cute!".
+- ?nametagged(Locked) # Will select all mobs that are named "Locked"
 - ?hostile not ?baby # Will select hostile mobs that are not babies.
 - ?mob(wolf) ?tamed # Will select tamed wolves.
 - not ?hostile ?silent # Will select passive and silent mobs.
