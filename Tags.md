@@ -1,4 +1,4 @@
-## Tags
+## Tags (Predicates)
 You can use tags to blacklist/whitelist mobs with certain properties.
 Combining tags alongside negating them gives you a powerful filtering tool, to only 
 blacklist/whitelist mobs you
