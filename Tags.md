@@ -59,6 +59,8 @@ You can find more details about which arguments they take in the next section.
 
 `?mob(type1, type2,...)` : Will only select mobs that are of one of the given types. Powerful when combined with other tags.
 
+`?leashed` : Will only select mobs that are leashed.
+
 ## Examples
 ```yaml
 - ?mob(cow, pig, sheep) ?baby ?nametagged(Cute!) # Will only select baby cows, pigs and sheep that are named "Cute!".
@@ -67,6 +69,7 @@ You can find more details about which arguments they take in the next section.
 - ?mob(wolf) ?tamed # Will select tamed wolves.
 - not ?hostile ?silent # Will select passive and silent mobs.
 - ?mob(creeper, zombie, skeleton) # Will only select creepers, zombies, and skeletons.
+- ?mob(chicken) ?leashed # Will only select chickens that are leashed.
 ```
 If you want to allow only whitelisted mobs, blacklist all mobs.
 ```yaml
